@@ -37,3 +37,6 @@ temp/
 
 # Test results
 test-results/
+
+# Screenshots
+*.png
